@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Letteraway — Love Letter Wall</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="logo">💌</div>
+          <div>
+            <h1>Letteraway</h1>
+            <p>Love letters, softly organized.</p>
+          </div>
+        </div>
+
+        <div class="card identity">
+          <h2>Send as</h2>
+          <div class="pill-group">
+            <button class="pill active">Name</button>
+            <button class="pill">Anonymous</button>
+          </div>
+          <div class="identity-name">
+            <label for="sender">Your name</label>
+            <input id="sender" type="text" value="Ari" />
+          </div>
+          <div class="anon-code">
+            <span>Anon ID</span>
+            <strong>LW-4821</strong>
+            <button class="ghost">Copy ID</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Filters</h2>
+          <div class="filter">
+            <span>Status</span>
+            <div class="pill-group">
+              <button class="pill active">Unread</button>
+              <button class="pill">Sent</button>
+              <button class="pill">Pinned</button>
+            </div>
+          </div>
+          <div class="filter">
+            <span>Date</span>
+            <input type="date" value="2024-09-21" />
+            <button class="ghost">Clear</button>
+          </div>
+          <div class="filter">
+            <span>Sort</span>
+            <select>
+              <option>Newest first</option>
+              <option>Scheduled soon</option>
+              <option>Favorites</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Templates</h2>
+          <div class="template-list">
+            <button class="template">Birthday sparkles</button>
+            <button class="template">Anniversary vows</button>
+            <button class="template">Seasonal warmth</button>
+            <button class="template">Self-love ritual</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Share</h2>
+          <div class="share-list">
+            <button class="share">Instagram story</button>
+            <button class="share">WhatsApp</button>
+            <button class="share">Link to wall</button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <h2>Love letter wall</h2>
+            <p>Post-it notes for every feeling. Draft, schedule, or share with friends.</p>
+          </div>
+          <div class="actions">
+            <button class="ghost">New buddy</button>
+            <button class="primary">Write letter</button>
+          </div>
+        </header>
+
+        <section class="grid">
+          <article class="note yellow">
+            <header>
+              <h3>Handwritten scan</h3>
+              <span>Unread · Sep 21</span>
+            </header>
+            <div class="note-body">
+              <div class="photo">
+                <span>Photo</span>
+              </div>
+              <p>"Found this note tucked into my journal. Keeping it safe."</p>
+            </div>
+            <footer>
+              <button class="ghost">Reply</button>
+              <button class="ghost">Pin</button>
+            </footer>
+          </article>
+
+          <article class="note blush">
+            <header>
+              <h3>To myself</h3>
+              <span>Pinned · Sep 18</span>
+            </header>
+            <div class="note-body">
+              <p>Dear me, thank you for showing up even when it was hard. Celebrate today.</p>
+              <div class="meta">
+                <span>Reminder: Sunday 8pm</span>
+              </div>
+            </div>
+            <footer>
+              <button class="ghost">Edit</button>
+              <button class="ghost">Share</button>
+            </footer>
+          </article>
+
+          <article class="note mint">
+            <header>
+              <h3>Letter buddy: Milo</h3>
+              <span>Scheduled · Sep 29</span>
+            </header>
+            <div class="note-body">
+              <p>Counting down to our first fall walk. I saved a spot for you by the lake.</p>
+              <div class="tag">Anniversary template</div>
+            </div>
+            <footer>
+              <button class="ghost">Reschedule</button>
+              <button class="ghost">Send now</button>
+            </footer>
+          </article>
+
+          <article class="note lilac">
+            <header>
+              <h3>Open wall</h3>
+              <span>New · 4 mins ago</span>
+            </header>
+            <div class="note-body">
+              <p>"If you're reading this, I hope you feel loved today."</p>
+              <div class="tag">Shared publicly</div>
+            </div>
+            <footer>
+              <button class="ghost">Reply</button>
+              <button class="ghost">Favorite</button>
+            </footer>
+          </article>
+
+          <article class="note blue">
+            <header>
+              <h3>Birthday capsule</h3>
+              <span>Draft · Oct 05</span>
+            </header>
+            <div class="note-body">
+              <p>Happy birthday, little star. I saved your favorite playlist.</p>
+              <div class="tag">Birthday template</div>
+            </div>
+            <footer>
+              <button class="ghost">Schedule</button>
+              <button class="ghost">Delete</button>
+            </footer>
+          </article>
+
+          <article class="note peach">
+            <header>
+              <h3>Unread bundle</h3>
+              <span>Unread · Sep 12</span>
+            </header>
+            <div class="note-body">
+              <p>Three tiny notes waiting. Tap to open the bundle and breathe in the joy.</p>
+              <div class="meta">
+                <span>2 handwritten · 1 typed</span>
+              </div>
+            </div>
+            <footer>
+              <button class="ghost">Open</button>
+              <button class="ghost">Archive</button>
+            </footer>
+          </article>
+        </section>
+
+        <section class="footer-bar">
+          <div class="footer-card">
+            <h4>Friends & buddies</h4>
+            <p>Find new pen pals or sync with your contacts for quick hearts.</p>
+            <button class="ghost">Discover buddies</button>
+          </div>
+          <div class="footer-card">
+            <h4>Reminders</h4>
+            <p>Stay on top of anniversaries, birthdays, and seasonal greetings.</p>
+            <button class="ghost">Set reminder</button>
+          </div>
+          <div class="footer-card">
+            <h4>Instagram templates</h4>
+            <p>Curated layouts for screenshots and story shares.</p>
+            <button class="ghost">View templates</button>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
